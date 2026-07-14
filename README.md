@@ -4,7 +4,7 @@ ACER Web Developer (Level 1) - Practical Exercise
 
 ## Links
 
-**Figma Design:** [https://www.figma.com/design/nlpszDt3lrQhrfXe2ix5WK...](https://www.figma.com/design/nlpszDt3lrQhrfXe2ix5WK/Fady-Khalife---Markr?node-id=0-1&t=Sr3aZP6hciPXd3Ac-1)
+**Figma Design:** [https://www.figma.com/design/nlpszDt3lrQhrfXe2ix5WK...](https://www.figma.com/design/nlpszDt3lrQhrfXe2ix5WK/Fady-Khalife---Markr?node-id=0-1&t=ZvVSmnIZbWVbkYqb-1)
 
 **Webflow Site:** [https://fady-khalife-markr.webflow.io](https://fady-khalife-markr.webflow.io)
 
